@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metas 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <h1>🎀 Metas 2026</h1>
+
+    <div class="auth">
+      <button id="loginBtn">Iniciar sesión con Google</button>
+      <button id="logoutBtn" style="display:none;">Cerrar sesión</button>
+    </div>
+
+    <p id="progressText">Progreso: 0%</p>
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="goalInput" placeholder="Escribe tu meta...">
+      <button id="addGoal">Agregar</button>
+    </div>
+
+    <ul id="goalList"></ul>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
