@@ -49,7 +49,6 @@ auth.onAuthStateChanged(user => {
 function loadGoals() {
   db.collection("metas")
     .where("userId", "==", userId)
-    .orderBy("createdAt")
     .onSnapshot(snapshot => {
       goals = [];
       snapshot.forEach(doc => {
@@ -59,6 +58,7 @@ function loadGoals() {
       updateProgress();
     });
 }
+
 
 function addGoal() {
   const text = goalInput.value.trim();
@@ -115,3 +115,4 @@ addGoalBtn.addEventListener("click", addGoal);
 goalInput.addEventListener("keypress", e => {
   if (e.key === "Enter") addGoal();
 });
+
